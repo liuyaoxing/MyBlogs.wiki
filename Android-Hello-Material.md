@@ -11,7 +11,8 @@ Google推出了Material Design，来统一Google各平台上的用户体验。�
 
 打开styles.xml文件，讲AppBaseTheme的节点parent属性修改为：android:Theme.Material.Light
 
-*** activity_main.xml：**
+activity_main.xml：
+```
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
@@ -28,8 +29,10 @@ Google推出了Material Design，来统一Google各平台上的用户体验。�
         android:text="@string/hello_world" />
 
 </RelativeLayout>
+```
 
-*** styles.xml：**
+styles.xml：
+```
 <resources>
     <style name="AppBaseTheme" parent="android:Theme.Material.Light"></style>
     <style name="AppTheme" parent="@style/AppBaseTheme">
@@ -41,7 +44,5 @@ Google推出了Material Design，来统一Google各平台上的用户体验。�
         <!-- theme UI controls like checkboxes and text fields -->
         <item name="android:colorAccent">#EEAD0E</item>
     </style>
-
 </resources>
-
-
+```
