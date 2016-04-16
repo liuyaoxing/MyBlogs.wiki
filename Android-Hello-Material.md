@@ -46,3 +46,28 @@ styles.xml：
     </style>
 </resources>
 ```
+
+## 运行结果
+![MeterialTheme_explorer.png](https://github.com/liuyaoxing/Android-Blogs/raw/master/wiki002/MaterialTheme_Result.png)
+
+```
+用了x86的模拟器也是慢的要死，真建议买一台真机用数据线连接测试。
+看看这日志，简直是龟速：
+[2016-04-16 16:54:03 - MaterialTheme] ------------------------------
+[2016-04-16 16:54:03 - MaterialTheme] Android Launch!
+[2016-04-16 16:54:03 - MaterialTheme] adb is running normally.
+[2016-04-16 16:54:03 - MaterialTheme] Performing com.example.materialtheme.MainActivity activity launch
+[2016-04-16 16:54:03 - MaterialTheme] Automatic Target Mode: Preferred AVD 'x86And5' is not available. Launching new emulator.
+[2016-04-16 16:54:03 - MaterialTheme] Launching a new emulator with Virtual Device 'x86And5'
+[2016-04-16 16:56:02 - Emulator] emulator: device fd:468
+[2016-04-16 16:56:02 - Emulator] 
+[2016-04-16 16:56:02 - Emulator] HAXM is working and emulator runs in fast virt mode
+[2016-04-16 16:56:17 - Emulator] emulator: emulator window was out of view and was recentered
+[2016-04-16 16:56:17 - Emulator] 
+[2016-04-16 16:56:17 - MaterialTheme] New emulator found: emulator-5554
+[2016-04-16 16:56:17 - MaterialTheme] Waiting for HOME ('android.process.acore') to be launched...
+[2016-04-16 16:56:18 - Emulator] emulator: UpdateChecker: skipped version check
+[2016-04-16 17:02:16 - MaterialTheme] HOME is up on device 'emulator-5554'
+[2016-04-16 17:02:16 - MaterialTheme] Uploading MaterialTheme.apk onto device 'emulator-5554'
+[2016-04-16 17:02:17 - MaterialTheme] Installing MaterialTheme.apk...
+```
