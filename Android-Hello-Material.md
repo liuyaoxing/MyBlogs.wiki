@@ -50,9 +50,9 @@ styles.xml：
 ## 运行结果
 ![MeterialTheme_explorer.png](https://github.com/liuyaoxing/Android-Blogs/raw/master/wiki002/MaterialTheme_Result.png)
 
-```
 用了x86的模拟器也是慢的要死，真建议买一台真机用数据线连接测试。
 看看这日志，简直是龟速：
+```
 [2016-04-16 16:54:03 - MaterialTheme] ------------------------------
 [2016-04-16 16:54:03 - MaterialTheme] Android Launch!
 [2016-04-16 16:54:03 - MaterialTheme] adb is running normally.
