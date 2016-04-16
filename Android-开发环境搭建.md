@@ -16,4 +16,9 @@
 
 ## Android System Image
 
-开发环境搭建完毕后，需要使用模拟器，Android提供了两种类型模拟器，ARM EABI和Intel x86架构的，Intel x86提升了运行速度，允许Android模拟器能够以原始速度（真机运行速度）运行在使用Intel x86处理器的电脑。在安装之前，需要在BIOS中的CPU选项启用虚拟技术和VT-x。启用Intel x86需要在SDK Manager中安装“Intel x86 Emulator Accelerator(HAXM install)”，SDK Manager会将程序下载至SDK 主目录下面的extras目录，虽然SDK Manager显示Installed，实际上仍需要运行安装程序完成安装。运行android-sdk-windows\extras\intel\Hardware_Accelerated_Execution_Manager\intelhaxm-android.exe ,并遵照安装指导执行。
+开发环境搭建完毕后，需要使用模拟器，Android提供了两种类型模拟器，ARM EABI和Intel x86架构的，Intel x86提升了运行速度，允许Android模拟器能够以原始速度（真机运行速度）运行在使用Intel x86处理器的电脑。<p>
+在安装之前，需要在BIOS中的CPU选项启用虚拟技术和VT-x。<p>
+启用Intel x86需要在SDK Manager中安装“Intel x86 Emulator Accelerator(HAXM install)”，SDK Manager会将程序下载至SDK 主目录下面的extras目录，虽然SDK Manager显示Installed，实际上仍需要运行安装程序完成安装。运行android-sdk-windows\extras\intel\Hardware_Accelerated_Execution_Manager\intelhaxm-android.exe ,并遵照安装指导执行。<p>
+
+模拟器配置：<p>
+![模拟器配置](https://github.com/liuyaoxing/Android-Blogs/raw/master/AVD_Manager_x86.png)
